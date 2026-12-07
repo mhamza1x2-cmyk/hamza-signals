@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect x="8" y="8" width="496" height="496" rx="96" fill="#0b0e11"/>
+  <rect x="8" y="8" width="496" height="496" rx="96" fill="none" stroke="#26303a" stroke-width="6"/>
+  <!-- rising candlesticks -->
+  <g stroke="#1f9d63" stroke-width="14" stroke-linecap="round">
+    <line x1="140" y1="330" x2="140" y2="250"/>
+    <line x1="256" y1="300" x2="256" y2="180"/>
+    <line x1="372" y1="270" x2="372" y2="110"/>
+  </g>
+  <g fill="#1f9d63">
+    <rect x="118" y="270" width="44" height="90" rx="8"/>
+    <rect x="234" y="200" width="44" height="110" rx="8"/>
+    <rect x="350" y="130" width="44" height="120" rx="8"/>
+  </g>
+  <!-- trend arrow -->
+  <path d="M118 380 L220 300 L290 340 L400 220" fill="none" stroke="#e6e9ee" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M400 220 l-8 44 M400 220 l-44 6" fill="none" stroke="#e6e9ee" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="256" y="462" font-family="system-ui, sans-serif" font-size="52" font-weight="700" fill="#8b98a5" text-anchor="middle">HS</text>
+</svg>
